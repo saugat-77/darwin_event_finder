@@ -1,0 +1,6 @@
+google-genai>=1.20.0
+pydantic>=2.7,<3
+requests>=2.32
+google-api-python-client>=2.130
+google-auth>=2.30
+tzdata>=2024.1
