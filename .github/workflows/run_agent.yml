@@ -34,6 +34,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_CALENDAR_ID: ${{ secrets.GOOGLE_CALENDAR_ID }}
+          # Pause switch: repo Settings > Secrets and variables > Actions > Variables > PAUSED = true
+          PAUSED: ${{ vars.PAUSED }}
         run: python agent.py
 
       - name: Commit seen_events.json if changed

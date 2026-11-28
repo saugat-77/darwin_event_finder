@@ -1,0 +1,13 @@
+# Secrets
+.env
+*service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Agent temp files
+seen_events.tmp
+seen_events.corrupt.json

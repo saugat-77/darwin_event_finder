@@ -19,8 +19,12 @@ Environment variables:
     GEMINI_API_KEY               Gemini API key (required)
     GOOGLE_SERVICE_ACCOUNT_JSON  Full service account JSON (required)
     GOOGLE_CALENDAR_ID           Destination calendar ID (required)
-    GEMINI_MODEL                 Optional model override (default below)
+    GEMINI_MODEL                 Optional preferred model, tried first
+    GEMINI_FALLBACK_MODELS       Optional comma-separated fallback list
+                                 (default: DEFAULT_GEMINI_MODELS below)
     LOG_LEVEL                    Optional logging level (default INFO)
+    PAUSED                       Optional; "true" makes every run exit immediately
+                                 without doing anything until set back to "false"
 """
 
 import hashlib
@@ -43,6 +47,13 @@ from zoneinfo import ZoneInfo
 import requests
 from pydantic import BaseModel, Field, ValidationError
 
+try:
+    from dotenv import load_dotenv
+
+    load_dotenv(Path(__file__).resolve().with_name(".env"))
+except ImportError:
+    pass  # python-dotenv not installed; rely on real environment variables
+
 # --------------------------------------------------------------------------- #
 # Configuration
 # --------------------------------------------------------------------------- #
@@ -55,7 +66,27 @@ SOURCES = [
 
 DARWIN_TZ = ZoneInfo("Australia/Darwin")
 CALENDAR_TIMEZONE = "Australia/Darwin"
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+# Tried in this order. If a model is overloaded (503), rate limited (429) or retired (404),
+# the next one is used. If all fail, the API is asked which Flash models exist right now.
+DEFAULT_GEMINI_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+]
+ATTEMPTS_PER_MODEL = 2
+
+
+def gemini_model_chain() -> list[str]:
+    primary = os.getenv("GEMINI_MODEL", "").strip()
+    fallbacks_env = os.getenv("GEMINI_FALLBACK_MODELS", "").strip()
+    fallbacks = [m.strip() for m in fallbacks_env.split(",")] if fallbacks_env else DEFAULT_GEMINI_MODELS
+    chain = []
+    for m in [primary, *fallbacks]:
+        if m and m not in chain:
+            chain.append(m)
+    return chain
 CALENDAR_SCOPES = ["https://www.googleapis.com/auth/calendar.events"]
 
 SEEN_EVENTS_FILE = Path(__file__).resolve().with_name("seen_events.json")
@@ -346,6 +377,44 @@ class GeminiExtractor:
         self.errors = errors
         self.types = types
         self.client = genai.Client(api_key=api_key)
+        self.models = gemini_model_chain()
+        self.dead: set[str] = set()  # models that returned 404 (retired / not found) this run
+        self.discovered = False
+        log.info("Gemini models (in order of preference): %s", ", ".join(self.models))
+
+    def _discover_models(self) -> list[str]:
+        """Last resort: ask the API which Flash models exist right now, newest first."""
+        try:
+            found = []
+            for m in self.client.models.list():
+                name = (m.name or "").removeprefix("models/")
+                actions = getattr(m, "supported_actions", None) or ["generateContent"]
+                if ("flash" in name and "generateContent" in actions
+                        and not any(x in name for x in ("image", "preview", "tts", "live", "embed", "audio"))):
+                    found.append(name)
+        except Exception as exc:
+            log.warning("Could not list Gemini models: %s", exc)
+            return []
+
+        def sort_key(name: str):
+            m = re.search(r"gemini-(\d+)(?:\.(\d+))?", name)
+            version = (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
+            return (version, "lite" not in name)
+
+        new = [n for n in sorted(found, key=sort_key, reverse=True) if n not in self.models]
+        if new:
+            log.info("Discovered extra Gemini models to try: %s", ", ".join(new))
+        return new
+
+    def _candidate_models(self):
+        for model in list(self.models):
+            if model not in self.dead:
+                yield model
+        if not self.discovered:
+            self.discovered = True
+            new = self._discover_models()
+            self.models += new
+            yield from new
 
     def extract(self, source_url: str, content: str) -> Optional[list[ExtractedEvent]]:
         """Return extracted events, or None if this page could not be processed."""
@@ -363,27 +432,49 @@ class GeminiExtractor:
             response_schema=ExtractionResult,
             temperature=0.1,
         )
-        for attempt in range(1, MAX_RETRIES + 1):
+        tried = []
+        for model in self._candidate_models():
+            tried.append(model)
+            events = self._try_model(model, source_url, prompt, config)
+            if events is not None:
+                if model != self.models[0]:
+                    log.info("Used fallback model %s for %s", model, source_url)
+                return events
+            if model not in self.dead:
+                log.warning("Model %s unavailable for %s; falling back to the next model", model, source_url)
+
+        if self.models and all(m in self.dead for m in self.models):
+            raise GeminiUnavailable(f"none of the Gemini models exist any more: {', '.join(self.models)}")
+        log.error("Gemini failed for %s with every model tried (%s)", source_url, ", ".join(tried))
+        return None
+
+    def _try_model(self, model: str, source_url: str, prompt: str, config) -> Optional[list[ExtractedEvent]]:
+        """Return events, or None to move on to the next model. Raises GeminiUnavailable on bad credentials."""
+        for attempt in range(1, ATTEMPTS_PER_MODEL + 1):
             try:
-                resp = self.client.models.generate_content(model=GEMINI_MODEL, contents=prompt, config=config)
+                resp = self.client.models.generate_content(model=model, contents=prompt, config=config)
                 return self._parse(resp)
             except self.errors.ClientError as exc:
                 code = getattr(exc, "code", None)
-                if code in (401, 403, 404) or (code == 400 and "api key" in str(exc).lower()):
-                    raise GeminiUnavailable(f"Gemini rejected the request ({code}): {exc}") from exc
-                if code != 429:
-                    log.error("Gemini client error for %s (%s): %s", source_url, code, exc)
+                if code in (401, 403) or (code == 400 and "api key" in str(exc).lower()):
+                    raise GeminiUnavailable(f"Gemini rejected the API key ({code}): {exc}") from exc
+                if code == 404:
+                    log.warning("Model %s not found or retired: %s", model, exc)
+                    self.dead.add(model)
                     return None
-                log.warning("Gemini rate limited for %s (attempt %d)", source_url, attempt)
+                if code == 429:
+                    log.warning("Model %s rate limited for %s (attempt %d)", model, source_url, attempt)
+                else:
+                    log.warning("Model %s client error %s for %s: %s", model, code, source_url, exc)
+                    return None
             except self.errors.ServerError as exc:
-                log.warning("Gemini server error for %s (attempt %d): %s", source_url, attempt, exc)
+                log.warning("Model %s server error for %s (attempt %d): %s", model, source_url, attempt, exc)
             except (ValueError, ValidationError) as exc:
-                log.warning("Malformed Gemini response for %s (attempt %d): %s", source_url, attempt, exc)
+                log.warning("Model %s gave a malformed response for %s (attempt %d): %s", model, source_url, attempt, exc)
             except Exception as exc:  # network errors etc.
-                log.warning("Gemini call failed for %s (attempt %d): %s", source_url, attempt, exc)
-            if attempt < MAX_RETRIES:
+                log.warning("Model %s call failed for %s (attempt %d): %s", model, source_url, attempt, exc)
+            if attempt < ATTEMPTS_PER_MODEL:
                 time.sleep(5 * attempt)
-        log.error("Gemini failed for %s after %d attempts", source_url, MAX_RETRIES)
         return None
 
     @staticmethod
@@ -532,8 +623,16 @@ class CalendarClient:
 # Main
 # --------------------------------------------------------------------------- #
 
+def is_paused() -> bool:
+    return os.getenv("PAUSED", "").strip().lower() in {"1", "true", "yes", "on"}
+
+
 def main() -> int:
     now = datetime.now(DARWIN_TZ)
+    if is_paused():
+        log.info("Darwin Event Finder is PAUSED (PAUSED=%s). Nothing fetched, nothing added. "
+                 "Set PAUSED=false to resume.", os.getenv("PAUSED"))
+        return 0
     log.info("Darwin Event Finder starting at %s", now.isoformat(timespec="seconds"))
     stats = Stats()
     seen = load_seen()
