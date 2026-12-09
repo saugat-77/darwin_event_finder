@@ -36,6 +36,15 @@
       "title": "Big D’s Cabaret",
       "venue": null
     },
+    "115ffb052000bd802d60aa2db026c91827577ad8502ce5a6b74d28e1795b3659": {
+      "added_at": "2026-12-09T16:38:21+09:30",
+      "calendar_event_id": "115ffb052000bd802d60aa2db026c91827577ad8502ce5a6b74d28e1795b3659",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/festival-of-us",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-01-26",
+      "title": "Festival of Us",
+      "venue": "Darwin Region"
+    },
     "1866dd5a3602cfe39a56dc4601dc78ba2b23e9f2f399f3ce7ae0047230392ffb": {
       "added_at": "2026-11-28T16:29:44+09:30",
       "calendar_event_id": "1866dd5a3602cfe39a56dc4601dc78ba2b23e9f2f399f3ce7ae0047230392ffb",
@@ -171,6 +180,15 @@
       "title": "A Taste of Veneto: Prosecco & Cicchetti",
       "venue": null
     },
+    "5fe82685c37f26a6400ed81094b574bc7dd84213ef6a7e011134018251ae192b": {
+      "added_at": "2026-12-09T16:38:26+09:30",
+      "calendar_event_id": "5fe82685c37f26a6400ed81094b574bc7dd84213ef6a7e011134018251ae192b",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/oz-run",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-01-26",
+      "title": "Oz Run",
+      "venue": "Darwin Region"
+    },
     "6de19956f1ddb16cebc79a0a6625ad722b0f44f68ed6e94fd097e35bf1595db6": {
       "added_at": "2026-11-28T16:29:52+09:30",
       "calendar_event_id": "6de19956f1ddb16cebc79a0a6625ad722b0f44f68ed6e94fd097e35bf1595db6",
@@ -270,6 +288,15 @@
       "title": "A Taste of Ireland - The Irish Music & Dance Sensation",
       "venue": null
     },
+    "c4469cdc27eb972a9fd522b2fb7cf1b8484d1c23ad61e6d53bcd497dd55ce737": {
+      "added_at": "2026-12-09T16:38:25+09:30",
+      "calendar_event_id": "c4469cdc27eb972a9fd522b2fb7cf1b8484d1c23ad61e6d53bcd497dd55ce737",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/dolly-i-will-always-love-you---darwin",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-07-24",
+      "title": "Dolly I Will Always Love You - Darwin",
+      "venue": "Darwin Region"
+    },
     "caefafb5a54e8f61b5c87a6e40a4c2414cd1b23556214d1c87f35c339254eb36": {
       "added_at": "2026-11-28T16:29:57+09:30",
       "calendar_event_id": "caefafb5a54e8f61b5c87a6e40a4c2414cd1b23556214d1c87f35c339254eb36",
@@ -286,6 +313,15 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2027-02-20",
       "title": "Northern Territory Games Festival",
+      "venue": "Darwin Region"
+    },
+    "cff080f9155d5a1420a5020fa9ff32299c31674cb038bbe9045023037ce998ec": {
+      "added_at": "2026-12-09T16:38:24+09:30",
+      "calendar_event_id": "cff080f9155d5a1420a5020fa9ff32299c31674cb038bbe9045023037ce998ec",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/an-evening-with-martin-clunes",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-24",
+      "title": "An Evening with Martin Clunes",
       "venue": "Darwin Region"
     },
     "d5c24cb00b97f4891a33808e4edea0acec7b47277c710f9f61c3d1d2e285096f": {
@@ -342,6 +378,15 @@
       "title": "Freddie or Not",
       "venue": "Darwin Region"
     },
+    "ebc9a58ca4e473dde7307c95750094d8fb11b29ee9f3fe88a1b0e4d2c24434b6": {
+      "added_at": "2026-12-09T16:38:22+09:30",
+      "calendar_event_id": "ebc9a58ca4e473dde7307c95750094d8fb11b29ee9f3fe88a1b0e4d2c24434b6",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/play-school-live-concert-humptys-big-celebration",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-02-27",
+      "title": "Play School Live Concert: Humpty’s Big Celebration",
+      "venue": "Darwin Region"
+    },
     "f4b6969cca09b6883b6cc5c8e327e5c99552e29f201af986b11bca4cb5b18a00": {
       "added_at": "2026-11-28T16:29:52+09:30",
       "calendar_event_id": "f4b6969cca09b6883b6cc5c8e327e5c99552e29f201af986b11bca4cb5b18a00",
@@ -349,6 +394,15 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2027-05-22",
       "title": "Litchfield Rural Show",
+      "venue": "Darwin Region"
+    },
+    "f51a822a64128b907de967d7bb57d8833931a2c578d247b604a3469f38511893": {
+      "added_at": "2026-12-09T16:38:23+09:30",
+      "calendar_event_id": "f51a822a64128b907de967d7bb57d8833931a2c578d247b604a3469f38511893",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/walk-for-a-bloke---darwin",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2026-03-21",
+      "title": "Walk for a Bloke - Darwin",
       "venue": "Darwin Region"
     },
     "fcb932c75c0e6c8c80010905fef678b0f7cf24faf906392435f8ea42922ed9b3": {
