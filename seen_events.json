@@ -1,5 +1,14 @@
 {
   "events": {
+    "00bc84c2bd8484207de9421afb2c590550e36ba4189fcbc9133d6482d91d83f4": {
+      "added_at": "2026-12-16T19:51:44+09:30",
+      "calendar_event_id": "00bc84c2bd8484207de9421afb2c590550e36ba4189fcbc9133d6482d91d83f4",
+      "event_url": "https://www.visittopend.com.au/events/event/87309-intelli-global-conferences",
+      "source_url": "https://www.visittopend.com.au/events",
+      "start": "2027-06-22",
+      "title": "Intelli Global Conferences",
+      "venue": null
+    },
     "03716acd2273ac80f6a28ba5a1d7b5416f58fc02f31642df13e0b5195ae4f7ab": {
       "added_at": "2026-11-28T16:30:08+09:30",
       "calendar_event_id": "03716acd2273ac80f6a28ba5a1d7b5416f58fc02f31642df13e0b5195ae4f7ab",
@@ -8,6 +17,24 @@
       "start": "2027-07-30",
       "title": "Garma Festival",
       "venue": null
+    },
+    "04981d5de50c66d981263ade4043148e197e344566488fd9c500e697c0732576": {
+      "added_at": "2026-12-16T19:51:30+09:30",
+      "calendar_event_id": "04981d5de50c66d981263ade4043148e197e344566488fd9c500e697c0732576",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/man-sings-the-same-song-over-and-over-again-for-an-hour",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-05",
+      "title": "Man Sings the Same Song Over and Over Again for an Hour",
+      "venue": "Darwin Region"
+    },
+    "07e94785f14d5165176d358fff14078ab899af0d9a1d8ac99b1d8257875cf025": {
+      "added_at": "2026-12-16T19:51:26+09:30",
+      "calendar_event_id": "07e94785f14d5165176d358fff14078ab899af0d9a1d8ac99b1d8257875cf025",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/ivan-aristeguieta---bobs-not-my-uncle",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-04",
+      "title": "Ivan Aristeguieta - Bob's Not My Uncle",
+      "venue": "Darwin Region"
     },
     "0917db5871741e289e007756d18ff9735a245897aa58d4783dbb934cd0d9dd34": {
       "added_at": "2026-11-28T16:29:56+09:30",
@@ -27,6 +54,15 @@
       "title": "2nd International Conference on Advances in Gravitation, Astrophysics, and Cosmology(ICAGAC2027)",
       "venue": null
     },
+    "098bb33d4db2032bd2c0b475ea5cec670998e0fb2fab12a4407c7aa9595b3362": {
+      "added_at": "2026-12-16T19:51:38+09:30",
+      "calendar_event_id": "098bb33d4db2032bd2c0b475ea5cec670998e0fb2fab12a4407c7aa9595b3362",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/dilruk-jayasinha---i-stand-corrected",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Dilruk Jayasinha - I Stand Corrected",
+      "venue": "Darwin Region"
+    },
     "10364fbf7d38d97aa9f8e3445966f4e95b24a1c25e3b4624300c00504b9849b4": {
       "added_at": "2026-11-28T16:30:01+09:30",
       "calendar_event_id": "10364fbf7d38d97aa9f8e3445966f4e95b24a1c25e3b4624300c00504b9849b4",
@@ -43,6 +79,24 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2027-01-26",
       "title": "Festival of Us",
+      "venue": "Darwin Region"
+    },
+    "123724e94b1a2b9c8e82488f621e0644bd02386e2ed062bda1121a460363a2e5": {
+      "added_at": "2026-12-16T19:51:20+09:30",
+      "calendar_event_id": "123724e94b1a2b9c8e82488f621e0644bd02386e2ed062bda1121a460363a2e5",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/nt-games-festival",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-02-20",
+      "title": "NT Games Festival",
+      "venue": "Darwin Region"
+    },
+    "1242feddc9affcf6228e1d5536acfd682bcfa02db6113a8ebf274cdf574e0567": {
+      "added_at": "2026-12-16T19:51:33+09:30",
+      "calendar_event_id": "1242feddc9affcf6228e1d5536acfd682bcfa02db6113a8ebf274cdf574e0567",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/raw-comedy-nt-final",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "RAW Comedy NT Final",
       "venue": "Darwin Region"
     },
     "1866dd5a3602cfe39a56dc4601dc78ba2b23e9f2f399f3ce7ae0047230392ffb": {
@@ -79,6 +133,15 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2026-12-03",
       "title": "SLIDE Youth Dance Theatre - The Letters",
+      "venue": "Darwin Region"
+    },
+    "274cb0437812ad450bab5a910180d7686340d56170a84d89e3e25bb6a4d02f35": {
+      "added_at": "2026-12-16T19:51:28+09:30",
+      "calendar_event_id": "274cb0437812ad450bab5a910180d7686340d56170a84d89e3e25bb6a4d02f35",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/laugh-lounge--no-set-list",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-05",
+      "title": "Laugh Lounge | No Set List",
       "venue": "Darwin Region"
     },
     "2a332e77b83302133a7699a9008759573e1700f30b42b231b88bf09caded3dbd": {
@@ -126,6 +189,15 @@
       "title": "Banff Mountain Film Festival - Darwin",
       "venue": "Darwin Region"
     },
+    "3bc4e1ab194035d897cabe657ca9e89d5e45179d999d5b7624e28d6165f03fb3": {
+      "added_at": "2026-12-16T19:51:39+09:30",
+      "calendar_event_id": "3bc4e1ab194035d897cabe657ca9e89d5e45179d999d5b7624e28d6165f03fb3",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/tash-york---drop-red-gorgeous",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Tash York - Drop Red Gorgeous",
+      "venue": "Darwin Region"
+    },
     "40be6e34bad9f7dc2810e597ac4381a855172e5e4847ff906edbd0b9825c0926": {
       "added_at": "2026-11-28T16:29:54+09:30",
       "calendar_event_id": "40be6e34bad9f7dc2810e597ac4381a855172e5e4847ff906edbd0b9825c0926",
@@ -171,6 +243,15 @@
       "title": "Run Your Outback Trail Festival",
       "venue": null
     },
+    "5a98a657975aad7472c8e22961b794675168c3b761a93978f3f2da9241cad1c7": {
+      "added_at": "2026-12-16T19:51:37+09:30",
+      "calendar_event_id": "5a98a657975aad7472c8e22961b794675168c3b761a93978f3f2da9241cad1c7",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/jack-russell---the-local-bloke",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Jack Russell - The Local Bloke",
+      "venue": "Darwin Region"
+    },
     "5aa431a5e9ef48590d4bd51063b96472245a9596f70f3d24e9e0dd3dc93a8090": {
       "added_at": "2026-11-28T16:30:05+09:30",
       "calendar_event_id": "5aa431a5e9ef48590d4bd51063b96472245a9596f70f3d24e9e0dd3dc93a8090",
@@ -187,6 +268,24 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2027-01-26",
       "title": "Oz Run",
+      "venue": "Darwin Region"
+    },
+    "6568b1e4a5d6c5fa225388f76d867f24c518bc3d142ea758e6726f2f0be44b2f": {
+      "added_at": "2026-12-16T19:51:32+09:30",
+      "calendar_event_id": "6568b1e4a5d6c5fa225388f76d867f24c518bc3d142ea758e6726f2f0be44b2f",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/class-clowns",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Class Clowns",
+      "venue": "Darwin Region"
+    },
+    "692fcec9b6542159834906212630490ad06bb34b8e960a6288d7d224c728df48": {
+      "added_at": "2026-12-16T19:51:30+09:30",
+      "calendar_event_id": "692fcec9b6542159834906212630490ad06bb34b8e960a6288d7d224c728df48",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/superwog-big-daddy-energy",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-05",
+      "title": "Superwog Big Daddy Energy",
       "venue": "Darwin Region"
     },
     "6de19956f1ddb16cebc79a0a6625ad722b0f44f68ed6e94fd097e35bf1595db6": {
@@ -225,6 +324,15 @@
       "title": "85th Bombing of Darwin Commemorative Service",
       "venue": null
     },
+    "751714fc5c3776ce42a0dbdebe2bc7ea9636c7e8aa4f7a822733743908cd6983": {
+      "added_at": "2026-12-16T19:51:39+09:30",
+      "calendar_event_id": "751714fc5c3776ce42a0dbdebe2bc7ea9636c7e8aa4f7a822733743908cd6983",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/the-mass-debate",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "The Mass Debate",
+      "venue": "Darwin Region"
+    },
     "7b228b0df39b4788fec0798a93f89406cc28cfba52be69cf5340002acfc6850a": {
       "added_at": "2026-11-28T16:29:48+09:30",
       "calendar_event_id": "7b228b0df39b4788fec0798a93f89406cc28cfba52be69cf5340002acfc6850a",
@@ -242,6 +350,24 @@
       "start": "2026-11-28",
       "title": "Christmas Light Trail",
       "venue": "Darwin Region"
+    },
+    "82f8933ab1575e1353f66a3a0bc7ded089c5f0837a211ef9107702fed9f5bb19": {
+      "added_at": "2026-12-16T19:51:25+09:30",
+      "calendar_event_id": "82f8933ab1575e1353f66a3a0bc7ded089c5f0837a211ef9107702fed9f5bb19",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/hannah-gadbsy",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-04",
+      "title": "Hannah Gadbsy",
+      "venue": "Darwin Region"
+    },
+    "84287320689a6e20cbcef58f5f001045e001842fe2f662bafbf5047999a3851e": {
+      "added_at": "2026-12-16T19:51:41+09:30",
+      "calendar_event_id": "84287320689a6e20cbcef58f5f001045e001842fe2f662bafbf5047999a3851e",
+      "event_url": "https://www.visittopend.com.au/events/event/87433-travelling-film-festival-katherine",
+      "source_url": "https://www.visittopend.com.au/events",
+      "start": "2027-02-18",
+      "title": "Travelling Film Festival Katherine",
+      "venue": null
     },
     "89b11f19923e1b0e69860cde4a7174af6cca6cc4efac891676a1b9f30e6ff85e": {
       "added_at": "2026-11-28T16:29:45+09:30",
@@ -261,6 +387,24 @@
       "title": "Randy Feltface - Gimmick",
       "venue": "Darwin Region"
     },
+    "9851ec30cd496e676e4eaadff9ec638d8d8fddaa6c8e1b458e1cb7c9ad942f13": {
+      "added_at": "2026-12-16T19:51:43+09:30",
+      "calendar_event_id": "9851ec30cd496e676e4eaadff9ec638d8d8fddaa6c8e1b458e1cb7c9ad942f13",
+      "event_url": "https://www.visittopend.com.au/events/event/87419-mr-snotbottom-comedian-for-kids",
+      "source_url": "https://www.visittopend.com.au/events",
+      "start": "2027-03-06",
+      "title": "Mr Snotbottom - Comedian for Kids!",
+      "venue": null
+    },
+    "9b1ae0ab3b9126f2ce66170ec404e8d46780723c22dc4f7b194afdf9a310447d": {
+      "added_at": "2026-12-16T19:51:35+09:30",
+      "calendar_event_id": "9b1ae0ab3b9126f2ce66170ec404e8d46780723c22dc4f7b194afdf9a310447d",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/laugh-lounge--very-important-information",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Laugh Lounge | Very Important Information",
+      "venue": "Darwin Region"
+    },
     "9dc3a1fc9095f32d5977b8743fca73050e4dba78c31a1d4d9132c8008380eb89": {
       "added_at": "2026-11-28T16:30:06+09:30",
       "calendar_event_id": "9dc3a1fc9095f32d5977b8743fca73050e4dba78c31a1d4d9132c8008380eb89",
@@ -269,6 +413,24 @@
       "start": "2027-05-22",
       "title": "Karrimanjbekkan An-me Kakadu: Taste of Kakadu",
       "venue": null
+    },
+    "9f8e7fd09ed702a2a50668f8ea1f8cdebebd7a127f3a911cf4db626334df1d0f": {
+      "added_at": "2026-12-16T19:51:22+09:30",
+      "calendar_event_id": "9f8e7fd09ed702a2a50668f8ea1f8cdebebd7a127f3a911cf4db626334df1d0f",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/rob-carlton---virgin-in-a-knife-fight",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-04",
+      "title": "Rob Carlton - Virgin in a Knife Fight",
+      "venue": "Darwin Region"
+    },
+    "a74bfd9a741183d76a3bdeb9f5dec7a5c0291d7e131cecfa93f3fab1b2696fdf": {
+      "added_at": "2026-12-16T19:51:41+09:30",
+      "calendar_event_id": "a74bfd9a741183d76a3bdeb9f5dec7a5c0291d7e131cecfa93f3fab1b2696fdf",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/adelaide-river-community-craft-market",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-04-24",
+      "title": "Adelaide River Community Craft Market",
+      "venue": "Darwin Region"
     },
     "a9188e5a3ac92c1fb4a0ec12a07cfe4d22e5ec83ee763bf6dd3f7f98ebe9e4cd": {
       "added_at": "2026-11-28T16:29:58+09:30",
@@ -288,6 +450,15 @@
       "title": "A Taste of Ireland - The Irish Music & Dance Sensation",
       "venue": null
     },
+    "b08aa24efc7cc12279f655cd849b9b136590dc282115415ddf66400c1444ab65": {
+      "added_at": "2026-12-16T19:51:24+09:30",
+      "calendar_event_id": "b08aa24efc7cc12279f655cd849b9b136590dc282115415ddf66400c1444ab65",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/laugh-lounge---top-floor-comedy-showcase",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-04",
+      "title": "Laugh Lounge | Top Floor Comedy Showcase",
+      "venue": "Darwin Region"
+    },
     "c4469cdc27eb972a9fd522b2fb7cf1b8484d1c23ad61e6d53bcd497dd55ce737": {
       "added_at": "2026-12-09T16:38:25+09:30",
       "calendar_event_id": "c4469cdc27eb972a9fd522b2fb7cf1b8484d1c23ad61e6d53bcd497dd55ce737",
@@ -295,6 +466,15 @@
       "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
       "start": "2027-07-24",
       "title": "Dolly I Will Always Love You - Darwin",
+      "venue": "Darwin Region"
+    },
+    "c8024773d85804fc6bf109b78029f552e87e71f07f834148e6f83f318628bbc5": {
+      "added_at": "2026-12-16T19:51:34+09:30",
+      "calendar_event_id": "c8024773d85804fc6bf109b78029f552e87e71f07f834148e6f83f318628bbc5",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/dane-simpson---always-was-always-will-be-funny",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Dane Simpson - Always Was, Always Will Be... Funny",
       "venue": "Darwin Region"
     },
     "caefafb5a54e8f61b5c87a6e40a4c2414cd1b23556214d1c87f35c339254eb36": {
@@ -324,6 +504,33 @@
       "title": "An Evening with Martin Clunes",
       "venue": "Darwin Region"
     },
+    "d11417c656d8d736b1dcf0fdb5a2578f1f903f8120c02b528a32a0d582dceedf": {
+      "added_at": "2026-12-16T19:51:19+09:30",
+      "calendar_event_id": "d11417c656d8d736b1dcf0fdb5a2578f1f903f8120c02b528a32a0d582dceedf",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/travelling-film-festival---darwin",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-02-18",
+      "title": "Travelling Film Festival - Darwin",
+      "venue": "Darwin Region"
+    },
+    "d1ec006d2e2717214c01140d3471f7f287c62e4b8eabb861eb2f6597b95c450a": {
+      "added_at": "2026-12-16T19:51:21+09:30",
+      "calendar_event_id": "d1ec006d2e2717214c01140d3471f7f287c62e4b8eabb861eb2f6597b95c450a",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/the-phatcave-with-mickey-d",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-03",
+      "title": "The Phatcave With Mickey D",
+      "venue": "Darwin Region"
+    },
+    "d2e23742e8d1399e95adcb7d9e7a4cf03ff38472b1d637d8a14f382f9ea65e40": {
+      "added_at": "2026-12-16T19:51:29+09:30",
+      "calendar_event_id": "d2e23742e8d1399e95adcb7d9e7a4cf03ff38472b1d637d8a14f382f9ea65e40",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/scout-boxall---gods-favourite",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-05",
+      "title": "Scout Boxall - God’s Favourite",
+      "venue": "Darwin Region"
+    },
     "d5c24cb00b97f4891a33808e4edea0acec7b47277c710f9f61c3d1d2e285096f": {
       "added_at": "2026-11-28T16:30:04+09:30",
       "calendar_event_id": "d5c24cb00b97f4891a33808e4edea0acec7b47277c710f9f61c3d1d2e285096f",
@@ -351,6 +558,24 @@
       "title": "Jack's Sack of Laughs",
       "venue": null
     },
+    "df3530bf4c3db5c112d8b72f29e57f84642e8c54400546e83b8f4abd064a5f1f": {
+      "added_at": "2026-12-16T19:51:27+09:30",
+      "calendar_event_id": "df3530bf4c3db5c112d8b72f29e57f84642e8c54400546e83b8f4abd064a5f1f",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/casting-off--a-good-catch-circus",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-05",
+      "title": "Casting Off - A Good Catch Circus",
+      "venue": "Darwin Region"
+    },
+    "e4e4e9ef32ee23ed56be7e3c98dab9651f3c53d01407a3d3e51c2057d8e2e4c6": {
+      "added_at": "2026-12-16T19:51:31+09:30",
+      "calendar_event_id": "e4e4e9ef32ee23ed56be7e3c98dab9651f3c53d01407a3d3e51c2057d8e2e4c6",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/sashi-perera---pear-tree",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Sashi Perera - Pear Tree",
+      "venue": "Darwin Region"
+    },
     "e73ed8671658afb1266b9593e53b96da26e6d6990b946e83752266bc43091b06": {
       "added_at": "2026-11-28T16:30:00+09:30",
       "calendar_event_id": "e73ed8671658afb1266b9593e53b96da26e6d6990b946e83752266bc43091b06",
@@ -359,6 +584,15 @@
       "start": "2026-12-05",
       "title": "Mickey D’s ANTI (XMAS PARTY) PARTY",
       "venue": null
+    },
+    "ea48038075b3d995a40ccb6e1e62a1db7f7ee29c7ac5a57d08c0ca6d231e9087": {
+      "added_at": "2026-12-16T19:51:36+09:30",
+      "calendar_event_id": "ea48038075b3d995a40ccb6e1e62a1db7f7ee29c7ac5a57d08c0ca6d231e9087",
+      "event_url": "https://northernterritory.com/darwin-and-surrounds/events/celia-pacquola--gift-horse",
+      "source_url": "https://northernterritory.com/darwin-and-surrounds/events",
+      "start": "2027-03-06",
+      "title": "Celia Pacquola | Gift Horse",
+      "venue": "Darwin Region"
     },
     "eb6ae8e549afa093ffc69cfd5bcdcf004061a6a09f6ef7d896268a94df868e04": {
       "added_at": "2026-11-28T16:30:03+09:30",
